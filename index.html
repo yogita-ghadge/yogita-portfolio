@@ -57,15 +57,16 @@ nav a[aria-current=page]{color:var(--blue);background:var(--soft)}
 .gh b{display:flex;align-items:center;gap:8px}.gh svg{width:20px;height:20px}
 
 .wrap{flex:1;min-height:0;display:grid;grid-template-columns:330px minmax(0,1fr);gap:22px;padding:22px max(3vw,16px);max-width:1360px;width:100%;margin:0 auto}
-aside{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+aside{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow-x:hidden;overflow-y:auto;scrollbar-width:thin;display:flex;flex-direction:column}
 .cover{height:84px;flex:none;background:linear-gradient(120deg,var(--deep),var(--blue) 55%,var(--sky));position:relative;overflow:hidden}
 .cover i{position:absolute;width:90px;height:90px;transform:rotate(45deg);border-radius:14px;background:rgba(255,255,255,.14);right:-18px;top:-30px}
 .cover i+i{right:58px;top:34px;width:46px;height:46px;background:rgba(255,255,255,.1)}
-.prof{padding:0 22px 20px;display:flex;flex-direction:column;gap:12px;flex:1;overflow:auto}
-.ava{width:84px;height:84px;margin-top:-42px;border-radius:24px;border:4px solid var(--card);background:linear-gradient(135deg,var(--sky),var(--deep));color:#fff;display:grid;place-items:center;font-size:30px;font-weight:800;position:relative}
+.prof{padding:0 22px 20px;display:flex;flex-direction:column;gap:12px;flex:1;position:relative;z-index:1}
+.ava{width:84px;height:84px;margin-top:-42px;flex:none;box-shadow:0 6px 16px -6px rgba(2,86,155,.45);border-radius:24px;border:4px solid var(--card);background:linear-gradient(135deg,var(--sky),var(--deep));color:#fff;display:grid;place-items:center;font-size:30px;font-weight:800;position:relative}
 .prof h1{margin:0;font-size:26px;line-height:1.15;font-weight:800}
 .prof .role{margin:-6px 0 0;color:var(--deep);font-weight:700}
 .chip{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:#e7f8ef;color:#08703f;font-weight:700;font-size:13px;padding:6px 12px;border-radius:99px}
+.views[hidden]{display:none!important}
 .views{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--mute)}
 .views svg{width:16px;height:16px;color:var(--blue)}.views b{color:var(--ink)}
 .chip b{width:8px;height:8px;border-radius:50%;background:var(--ok)}
@@ -74,7 +75,7 @@ aside{background:var(--card);border:1px solid var(--line);border-radius:20px;ove
 .rows svg{width:17px;height:17px;flex:none;color:var(--blue)}
 .rows span{overflow-wrap:anywhere}
 .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
-.btn{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border-radius:11px;font:700 14px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.btn{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border-radius:11px;font:700 14px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
 .btn.pri{background:var(--blue);border-color:var(--blue);color:#fff;grid-column:1/-1}
 .btn svg{width:17px;height:17px}
 
