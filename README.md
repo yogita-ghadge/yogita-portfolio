@@ -88,6 +88,4 @@ Hiring for a Flutter or Android role? I'd love to hear from you.
 
 ---
 
-<sub>Website designed and maintained with support from **Sachin**.</sub>
-
 <sub>© 2026 Yogita Ghadge</sub>
