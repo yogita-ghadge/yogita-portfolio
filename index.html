@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yogita Ghadge | Flutter &amp; Android Developer</title>
+<meta name="description" content="Yogita Ghadge - Flutter and Android developer with 9+ years of experience in major banking and fintech apps. Mumbai. Open to work.">
+<meta name="theme-color" content="#0061a4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f8f9ff;--s0:#ffffff;--s1:#f2f3fa;--s2:#eceef4;--s3:#e6e8ee;
+--on:#191c20;--onv:#42474e;--ol:#73777f;--olv:#c2c7cf;
+--pri:#0061a4;--onpri:#ffffff;--pc:#d1e4ff;--onpc:#001d36;
+--sc:#d7e3f7;--onsc:#101c2b;--tc:#f2daff;--ontc:#2e004e;
+--okc:#c4eed0;--onok:#07391d;--ok:#1e8e4f;
+--sh:0 1px 2px rgba(0,0,0,.08),0 2px 6px rgba(0,0,0,.06)}
+:root[data-theme=dark]{
+--bg:#111418;--s0:#191c20;--s1:#1d2024;--s2:#22262b;--s3:#2c3036;
+--on:#e1e2e8;--onv:#c2c7cf;--ol:#8c9199;--olv:#42474e;
+--pri:#9ecaff;--onpri:#003258;--pc:#00497d;--onpc:#d1e4ff;
+--sc:#3b4858;--onsc:#d7e3f7;--tc:#4f3a66;--ontc:#f2daff;
+--okc:#1d5133;--onok:#b7f1c9;--ok:#6fdc98;
+--sh:0 1px 2px rgba(0,0,0,.5),0 2px 6px rgba(0,0,0,.3)}
+:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--on);font:15px/1.5 "Roboto Flex",Roboto,system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column;transition:background .25s,color .25s}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+svg{flex:none}
+
+.bar{flex:none;height:64px;display:flex;align-items:center;gap:12px;padding:0 max(2.4vw,12px)}
+.brand{display:flex;flex-direction:column;text-decoration:none;font-size:17px;font-weight:700;line-height:1.15;margin-right:18px}
+.brand small{font-size:12px;font-weight:500;color:var(--onv)}
+.sp{flex:1}
+.ibtn{width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--onv);display:grid;place-items:center;cursor:pointer;position:relative}
+.ibtn:hover{background:var(--s3)}
+.ibtn svg{width:22px;height:22px}
+.otw{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px 0 14px;border-radius:20px;background:var(--okc);color:var(--onok);text-decoration:none;font-weight:600;font-size:14px}
+.otw:hover{filter:brightness(.97)}
+.otw svg{width:18px;height:18px}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:pl 2s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}70%,100%{box-shadow:0 0 0 8px transparent}}}
+
+.wrap{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(16px,2.5vw,36px);padding:0 max(2.4vw,12px) 16px;max-width:1400px;width:100%;margin:0 auto}
+
+.hero{display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,2.2vh,22px);padding:8px clamp(4px,1.4vw,20px) 8px 4px;overflow-y:auto;scrollbar-width:none}
+.kick{margin:0;font-size:13.5px;font-weight:600;color:var(--pri)}
+.hero h1{margin:0;font-size:clamp(30px,3.3vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+.sum{margin:0;font-size:16px;color:var(--onv);max-width:52ch}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;border-top:1px solid var(--olv);padding-top:clamp(12px,2vh,20px)}
+.figs dt{font-size:clamp(28px,2.6vw,38px);font-weight:600;line-height:1;color:var(--pri)}
+.figs dd{margin:6px 0 0;font-size:13px;color:var(--onv);line-height:1.35}
+.acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.fbtn,.obtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:23px;text-decoration:none;font:600 14.5px "Roboto Flex",sans-serif;border:0;cursor:pointer}
+.fbtn{background:var(--pri);color:var(--onpri);box-shadow:var(--sh)}
+.obtn{border:1px solid var(--ol);color:var(--pri);background:transparent}
+.obtn:hover{background:var(--s1)}
+.fbtn svg,.obtn svg{width:18px;height:18px}
+.contact{margin:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;color:var(--onv)}
+.contact span{white-space:nowrap}.contact b{color:var(--on);font-weight:600}
+.views[hidden]{display:none}
+
+main{background:var(--s0);border-radius:28px;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--sh)}
+.seg{display:flex;gap:4px;background:var(--s2);border-radius:24px;padding:4px}
+.seg a{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:20px;font-weight:600;font-size:14px;text-decoration:none;color:var(--onv);white-space:nowrap}
+.seg a[aria-current=page]{background:var(--s0);color:var(--pri);box-shadow:var(--sh)}
+.seg a:not([aria-current=page]):hover{background:var(--s1)}
+section{flex:1;min-height:0;overflow-y:auto;padding:20px 22px 24px;scrollbar-width:thin}
+section[hidden]{display:none}
+h2{margin:6px 0 12px;font-size:16px;font-weight:600;color:var(--onv)}
+h2:not(:first-child){margin-top:24px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--s1);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card.feat{grid-column:1/-1;background:var(--pc);color:var(--onpc)}
+.card.feat .cat,.card.feat p{color:var(--onpc)}
+.card.feat .chips em{background:color-mix(in srgb,var(--onpc) 12%,transparent);color:var(--onpc);border-color:transparent}
+.cat{font-size:12.5px;font-weight:600;color:var(--pri)}
+.card h3{margin:0;font-size:17px;font-weight:600;line-height:1.3}
+.card p{margin:0;font-size:14px;color:var(--onv)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips em{font-style:normal;font-size:12.5px;font-weight:500;height:28px;display:inline-flex;align-items:center;padding:0 10px;border-radius:8px;border:1px solid var(--olv);color:var(--onv)}
+
+.ghrow{display:flex;align-items:center;gap:12px;background:var(--s1);border-radius:20px;padding:12px 16px;text-decoration:none;margin-bottom:12px}
+.ghrow:hover{background:var(--s2)}
+.ghrow svg{width:24px;height:24px}
+.ghrow b{font-weight:600}.ghrow span{flex:1;font-size:13px;color:var(--onv)}
+.ghrow i{font-style:normal;font-weight:600;color:var(--pri);font-size:14px}
+.empty{border:1.5px dashed var(--olv);border-radius:20px;padding:32px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;color:var(--onv)}
+.empty svg{width:36px;height:36px;color:var(--pri);margin-bottom:4px}
+.empty b{color:var(--on);font-size:16px;font-weight:600}
+.repo .rm{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--onv)}
+.repo .rm i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--pri);margin-right:5px}
+.ra{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:2px}
+.ra a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:18px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--ol);color:var(--pri)}
+.ra a.try{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
+.repo h3{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;font-weight:600}
+.collab{display:flex;flex-wrap:wrap;align-items:center;gap:6px;border-top:1px solid var(--olv);padding-top:8px}
+.collab[hidden]{display:none}
+.cbadge{display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 10px;border-radius:8px;background:var(--tc);color:var(--ontc);font-size:12px;font-weight:600}
+.cbadge svg{width:15px;height:15px}
+.cuser{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px 0 3px;border-radius:15px;border:1px solid var(--olv);font-size:12.5px;font-weight:500;text-decoration:none}
+.cuser img{width:24px;height:24px;border-radius:50%;background:var(--s2)}
+
+.tl{display:flex;flex-direction:column;gap:10px}
+.job{background:var(--s1);border-radius:20px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px}
+.job h3{margin:0;font-size:16px;font-weight:600}
+.job .co{font-size:14px;color:var(--pri);font-weight:500}
+.job .dt{grid-column:2;grid-row:1/3;text-align:right;font-size:13px;font-weight:600;white-space:nowrap}
+.job .dt small{display:block;font-weight:400;color:var(--onv)}
+.job ul{grid-column:1/-1;margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--onv)}
+.job li{margin:2px 0}
+.job.now{background:var(--pc);color:var(--onpc)}
+.job.now .co,.job.now ul,.job.now .dt small{color:var(--onpc)}
+.edu{background:var(--s1);border-radius:20px;padding:18px;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px}
+.edu .ic{grid-row:span 3;width:48px;height:48px;border-radius:14px;background:var(--sc);color:var(--onsc);display:grid;place-items:center}
+.edu .ic svg{width:24px;height:24px}
+.edu h3{margin:0;font-size:16px;font-weight:600}
+.edu span{font-size:14px;color:var(--onv)}
+
+.stk{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.stk .card h3{font-size:15px}
+.stk .chips em{font-size:13.5px;height:32px;padding:0 12px;color:var(--on)}
+
+@media(max-width:860px){
+ .bar{height:auto;flex-wrap:wrap;gap:8px;padding:10px 12px}
+ .brand{margin:0}.brand small{display:none}
+ .seg{order:3;width:100%}.seg a{flex:1;justify-content:center;padding:0 6px}
+ .otw{height:36px;padding:0 12px;font-size:13px}
+ .wrap{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:10px;padding:0 10px 10px}
+ .hero{gap:8px;padding:2px 4px;overflow:visible}
+ .hero h1{font-size:22px}
+ .sum,.contact,.kick{display:none}
+ .figs{gap:8px;padding-top:8px}.figs dt{font-size:22px}.figs dd{font-size:11.5px;margin-top:3px}
+ .fbtn,.obtn{height:40px;padding:0 14px;font-size:13.5px;flex:1}
+ main{border-radius:24px}
+ section{padding:14px 12px 20px}
+ .grid,.stk{grid-template-columns:1fr}
+ .job{grid-template-columns:1fr}.job .dt{grid-column:1;grid-row:auto;text-align:left;order:-1}.job .dt small{display:inline;margin-left:6px}
+}
+@media(prefers-reduced-motion:no-preference){section:not([hidden]){animation:in .3s cubic-bezier(.2,0,0,1)}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
+</style>
+<script>
+(function(){var t=null;try{t=localStorage.getItem('yg-theme')}catch(e){}
+var d=document.documentElement;if(!t)t=d.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.setAttribute('data-theme',t)})();
+</script>
+</head>
+<body>
+<header class="bar">
+ <a class="brand" href="#work">Yogita Ghadge<small>Flutter &amp; Android</small></a>
+ <nav class="seg" aria-label="Sections">
+  <a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a>
+ </nav>
+ <div class="sp"></div>
+ <button class="ibtn" id="theme" type="button" aria-label="Switch to dark theme" title="Switch theme"><svg id="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"></svg></button>
+ <a class="otw" href="mailto:yogita.ghadge009@gmail.com?subject=Job%20opportunity%20-%20Flutter%20Developer" title="Email Yogita about a role"><b class="pulse"></b>Open to work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+</header>
+
+<div class="wrap">
+ <div class="hero">
+  <p class="kick">Portfolio · Mumbai · Available now</p>
+  <h1>Mobile apps for banking and fintech, built in Flutter and native Android.</h1>
+  <p class="sum">9+ years shipping secure, high-traffic mobile products: from a major digital banking platform to airline, payments and utility apps. Clean architecture, Bloc and MVVM, real-time APIs.</p>
+  <dl class="figs">
+   <div><dt>9+</dt><dd>years of mobile development</dd></div>
+   <div><dt>10+</dt><dd>apps shipped to production</dd></div>
+   <div><dt>5</dt><dd>industries: banking, fintech, travel, media, utilities</dd></div>
+  </dl>
+  <div class="acts">
+   <a class="fbtn" href="mailto:yogita.ghadge009@gmail.com?subject=Job%20opportunity%20-%20Flutter%20Developer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get in touch</a>
+   <a class="obtn" href="https://github.com/yogita-ghadge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a>
+   <button class="ibtn" id="copy" type="button" aria-label="Copy email address" title="Copy yogita.ghadge009@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+  </div>
+  <p class="contact"><span>yogita.ghadge009@gmail.com</span><span>+91 84335 66219</span><span class="views" id="vc" hidden><b id="vcn"></b> site visits</span></p>
+ </div>
+
+ <main>
+
+  <section id="work">
+   <h2>Key projects</h2>
+   <div class="grid" id="pg"></div>
+   <h2>Repositories</h2>
+   <a class="ghrow" href="https://github.com/yogita-ghadge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><b>GitHub</b><span>github.com/yogita-ghadge</span><i>Open GitHub →</i></a>
+   <div class="grid" id="rp" hidden></div>
+   <div class="empty" id="rpe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4a2 2 0 0 1 2-2h12v16H7a2 2 0 0 0-2 2z"/><path d="M5 20a2 2 0 0 0 2 2h12v-4"/><path d="M9 7h6M9 11h4"/></svg><b>Repositories coming soon</b><span>Flutter and Android projects will appear here automatically as they are published.</span></div>
+  </section>
+
+  <section id="experience" hidden>
+   <h2>Work history</h2>
+   <div class="tl" id="xp"></div>
+   <h2>Education</h2>
+   <div class="edu">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></div>
+    <h3>B.E. in Computer Engineering</h3>
+    <span>Pune University · 2011 – 2014</span>
+    <span>Sharad Chandra Pawar College of Engineering, Dumbarwadi (Otur), Pune</span>
+   </div>
+  </section>
+
+  <section id="stack" hidden>
+   <h2>Technical stack</h2>
+   <div class="stk" id="sg"></div>
+  </section>
+ </main>
+</div>
+
+<script>
+{
+const jobs=[
+["Dec 2021 – Sep 2026","4 yrs 10 mos","IT Analyst (Flutter Developer)","Tata Consultancy Services · Mumbai",[
+ "Delivered Flutter modules for a major digital banking platform on Android and iOS",
+ "Worked on landing and current account journeys; maintained account overview, fund transfers and authentication",
+ "Set up clean architecture with Bloc state management for maintainability and scale",
+ "Integrated REST APIs for real-time transactions, payments and account sync",
+ "Improved load times and responsiveness; applied encryption and session management",
+ "Worked with backend and design teams for pixel-perfect UI and faster APIs"]],
+["Apr 2021 – Dec 2021","9 mos","Android Developer","Diverse Lynx Pvt. Ltd. · Mumbai",[
+ "Built and enhanced an airline app: flight search, booking and real-time flight updates",
+ "Delivered mobile check-in and digital boarding passes",
+ "Integrated flight schedule, loyalty program and payment gateway APIs",
+ "Reduced crash rates and improved stability; added barcode scanning with ZXing"]],
+["Mar 2020 – Dec 2020","10 mos","Android Developer","Shaw Infosoft Pvt. Ltd. · Mumbai",[
+ "Built a sales admin app for a DTH provider: plan selection, payment and prebooking",
+ "Supported online and offline flows with a dynamic UI",
+ "Added Firebase notifications and SQLite for offline support"]],
+["Jan 2018 – Dec 2019","2 yrs","Android Developer","Innowave IT Infrastructure Ltd. · Mumbai",[
+ "Sole developer on 4 apps for a public electricity utility",
+ "Consumer app for bills, billing history and online payments (net banking, cards) via CCAvenue",
+ "MIS dashboard for billing stats, new connections and complaints using MPAndroidChart",
+ "Engineer apps for supply interruptions, technical complaints, asset and outage management"]],
+["Jan 2017 – Dec 2017","1 yr","Senior Android Developer / Lead","Aark Infosoft Pvt. Ltd. · Mumbai",[
+ "Led development of a point-of-sale app for a payments bank",
+ "Built ordering by menu and product category with bill generation and printing",
+ "Used SQLite local storage with MVVM and Clean Architecture"]],
+["Sep 2015 – Dec 2016","1 yr 4 mos","Android Developer","Playerzpot Media Pvt. Ltd. · Mumbai",[
+ "Developed Android applications across client projects"]]];
+const projs=[
+["Banking · Flutter","Major digital banking platform","Digital banking and lifestyle app for one of India's largest banks, built in Flutter for Android and iOS. Landing and current account journeys, fund transfers and authentication; clean architecture with Bloc, real-time banking APIs, encryption and session management.",["Flutter","Dart","Bloc","REST APIs","Firebase","CI/CD"],1],
+["Travel · Android","Airline booking app","Flight search, booking, real-time updates, mobile check-in and digital boarding passes. Schedule, loyalty and payment APIs; lower crash rates.",["Kotlin","Java","MVVM","Jetpack","SQLite"]],
+["Media · Android","DTH sales admin app","Plan selection, payment and prebooking, working online and offline with a dynamic UI.",["Kotlin","Firebase","SQLite"]],
+["Fintech · Android","Point-of-sale app for a payments bank","Food orders by menu and category, with bill generation and printing.",["Kotlin","Java","SQLite"]],
+["Utility · Android","Electricity utility app suite","Consumer bill-payment app, plus MIS dashboard, workforce and outage-management apps.",["Java","CCAvenue","ZXing","MPAndroidChart"]]];
+const skills=[
+["Languages & frameworks",["Flutter","Dart","Kotlin","Java","Android SDK","XML"]],
+["Architecture",["Clean Architecture","MVVM","MVP","Bloc"]],
+["APIs & data",["RESTful APIs","JSON","SOAP / K-SOAP","SQLite","Firebase Realtime DB","Firebase Notifications"]],
+["Integrations",["CCAvenue payments","ZXing barcode","MPAndroidChart","Crashlytics"]],
+["Tools",["Android Studio","VS Code","Jetpack Compose","Git","GitHub","GitLab","Bitbucket","SVN","CI/CD"]],
+["Ways of working",["Agile","Scrum"]]];
+const $=id=>document.getElementById(id);
+const tg=a=>'<div class="chips">'+a.map(t=>'<em>'+t+'</em>').join('')+'</div>';
+$('xp').innerHTML=jobs.map((j,i)=>'<div class="job'+(i?'':' now')+'"><h3>'+j[2]+'</h3><div class="dt">'+j[0]+'<small>'+j[1]+'</small></div><div class="co">'+j[3]+'</div><ul>'+j[4].map(b=>'<li>'+b+'</li>').join('')+'</ul></div>').join('');
+$('pg').innerHTML=projs.map(p=>'<div class="card'+(p[4]?' feat':'')+'"><span class="cat">'+p[0]+'</span><h3>'+p[1]+'</h3><p>'+p[2]+'</p>'+tg(p[3])+'</div>').join('');
+$('sg').innerHTML=skills.map(s=>'<div class="card"><h3>'+s[0]+'</h3>'+tg(s[1])+'</div>').join('');
+
+/* theme */
+const root=document.documentElement;
+const icons={dark:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',light:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>'};
+function paint(){const t=root.getAttribute('data-theme')==='dark'?'dark':'light';$('ti').innerHTML=icons[t];
+ $('theme').setAttribute('aria-label','Switch to '+(t==='dark'?'light':'dark')+' theme');
+ document.querySelector('meta[name=theme-color]').content=t==='dark'?'#111418':'#0061a4';}
+$('theme').addEventListener('click',()=>{const n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('yg-theme',n)}catch(e){}paint()});
+paint();
+
+/* sections */
+const ids=['work','experience','stack'];
+const links=[...document.querySelectorAll('.seg a')];
+function show(){
+ const h=location.hash.slice(1);const id=ids.includes(h)?h:'work';
+ ids.forEach(x=>$(x).hidden=x!==id);
+ links.forEach(a=>a.getAttribute('href')==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $(id).scrollTop=0;
+}
+window.addEventListener('hashchange',show);show();
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;
+ const i=Math.max(0,ids.indexOf(location.hash.slice(1)));
+ if(e.key==='ArrowRight')location.hash=ids[(i+1)%ids.length];
+ if(e.key==='ArrowLeft')location.hash=ids[(i+ids.length-1)%ids.length];});
+
+/* GitHub repos + collaborators */
+const GH='yogita-ghadge';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>{try{const x=new URL(/^https?:\/\//i.test(u)?u:'https://'+u);return /^https?:$/.test(x.protocol)?x.href:''}catch(e){return ''}};
+const cacheGet=k=>{try{const c=JSON.parse(sessionStorage.getItem(k)||'null');return c&&Date.now()-c.t<600000?c.d:null}catch(e){return null}};
+const cacheSet=(k,d)=>{try{sessionStorage.setItem(k,JSON.stringify({t:Date.now(),d}))}catch(e){}};
+function drawRepos(list){
+ const show=list.filter(r=>r&&r.name&&!r.fork&&!r.archived&&!r.private&&r.name.toLowerCase()!==GH+'.github.io');
+ if(!show.length)return;
+ $('rp').innerHTML=show.map(r=>{
+  const live=r.homepage?safeUrl(r.homepage):(r.has_pages?'https://'+GH+'.github.io/'+encodeURIComponent(r.name)+'/':'');
+  const upd=new Date(r.pushed_at||r.updated_at).toLocaleDateString('en-IN',{month:'short',year:'numeric'});
+  return '<div class="card repo" data-repo="'+esc(r.name)+'"><h3>'+esc(r.name)+'</h3>'
+  +'<p>'+(r.description?esc(r.description):'No description yet.')+'</p>'
+  +'<div class="rm">'+(r.language?'<span><i></i>'+esc(r.language)+'</span>':'')+'<span>★ '+(+r.stargazers_count||0)+'</span><span>Updated '+esc(upd)+'</span></div>'
+  +'<div class="ra"><a href="'+esc(r.html_url)+'" target="_blank" rel="noopener">View code</a>'+(live?'<a class="try" href="'+esc(live)+'" target="_blank" rel="noopener">Try it live ↗</a>':'')+'</div>'
+  +'<div class="collab" hidden></div></div>';
+ }).join('');
+ $('rp').hidden=false;$('rpe').hidden=true;
+ show.slice(0,12).forEach(r=>loadCollab(r.name));
+}
+async function loadCollab(name){
+ const key='gh-collab-'+GH+'-'+name;let d=cacheGet(key);
+ if(!d){try{const r=await fetch('https://api.github.com/repos/'+GH+'/'+encodeURIComponent(name)+'/contributors?per_page=30',{headers:{Accept:'application/vnd.github+json'}});
+  if(r.status===204)d=[];else if(r.ok)d=await r.json();else return;cacheSet(key,d)}catch(e){return}}
+ if(!Array.isArray(d))return;
+ const people=d.filter(u=>u&&u.login&&u.type!=='Bot'&&u.login.toLowerCase()!==GH);
+ if(!people.length)return;
+ const card=[...document.querySelectorAll('.repo')].find(c=>c.dataset.repo===name);if(!card)return;
+ const box=card.querySelector('.collab');
+ box.innerHTML='<span class="cbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5.5 5"/></svg>Collaborator'+(people.length>1?'s':'')+'</span>'
+  +people.map(u=>'<a class="cuser" href="'+esc(u.html_url||'https://github.com/'+u.login)+'" target="_blank" rel="noopener" title="'+esc(u.login)+' on GitHub"><img src="'+esc(String(u.avatar_url||'')+(String(u.avatar_url||'').includes('?')?'&':'?')+'s=48')+'" alt="" width="24" height="24" loading="lazy">'+esc(u.login)+'</a>').join('');
+ box.hidden=false;
+}
+(async()=>{
+ const key='gh-repos-'+GH;const c=cacheGet(key);if(c){drawRepos(c);return}
+ try{const r=await fetch('https://api.github.com/users/'+GH+'/repos?sort=pushed&per_page=100',{headers:{Accept:'application/vnd.github+json'}});
+  if(!r.ok)return;const d=await r.json();if(!Array.isArray(d))return;cacheSet(key,d);drawRepos(d);}catch(e){}
+})();
+
+/* visit counter (GoatCounter) */
+const GC='yogita-ghadge';
+if(!/claude|localhost|127\.0\.0\.1/.test(location.hostname)&&location.hostname){
+ const t=document.createElement('script');t.async=true;t.src='https://gc.zgo.at/count.js';t.dataset.goatcounter='https://'+GC+'.goatcounter.com/count';document.body.appendChild(t);
+}
+fetch('https://'+GC+'.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(d=>{
+ if(!d||d.count==null)return;const n=String(d.count).trim();if(!n||n==='0')return;
+ $('vcn').textContent=n;$('vc').hidden=false;
+}).catch(()=>{});
+
+/* copy email */
+const cb=$('copy');const cbi=cb.innerHTML;
+cb.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('yogita.ghadge009@gmail.com');cb.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg>';cb.title='Copied'}catch(e){cb.title='yogita.ghadge009@gmail.com'}
+ setTimeout(()=>{cb.innerHTML=cbi;cb.title='Copy yogita.ghadge009@gmail.com'},2000)});
+}
+</script>
+</body>
+</html>
